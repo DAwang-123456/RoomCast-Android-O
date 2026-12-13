@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">房间投屏 · 社区版</string>
+    <string name="privacy_title">共享整个屏幕前</string>
+    <string name="privacy_info">画面和开启的内部音频会通过局域网明文 HTTP 传输，可能被网络中的其他人看到或听到。请确认彩条出现在自己的电视上，隐藏私人通知，避免显示密码和支付信息。\n\n录音权限仅用于采集应用允许共享的播放声音，麦克风保持关闭。可在通知栏或本应用中随时停止镜像。</string>
+    <string name="privacy_continue">知道了，继续</string>
+    <string name="privacy_cancel">取消</string>
+</resources>

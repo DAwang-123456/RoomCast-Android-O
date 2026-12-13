@@ -1,0 +1,8 @@
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.apk binary
+*.jar binary
+*.ts binary
+
+*.sh text eol=lf
+*.yml text eol=lf

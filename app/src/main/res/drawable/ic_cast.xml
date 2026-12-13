@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RoomCast contributors, 2026. SPDX-License-Identifier: Apache-2.0 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp" android:height="36dp"
+    android:viewportWidth="36" android:viewportHeight="36">
+    <!-- A small handset overlaps a wide display. Transparent cutouts also work as a status icon. -->
+    <path android:fillColor="#00796B"
+        android:pathData="M6,4H31Q34,4 34,7V22Q34,25 31,25H16V22H31V7H6V10H3V7Q3,4 6,4Z M16,27H26V30H16Z"/>
+    <path android:fillColor="#00796B" android:fillType="evenOdd"
+        android:pathData="M4,12H12Q14,12 14,14V30Q14,32 12,32H4Q2,32 2,30V14Q2,12 4,12Z M4.5,15V28H11.5V15Z M7,29V30.5H9V29Z"/>
+    <path android:fillColor="#00796B"
+        android:pathData="M17,10H27V20H24V15L18,21L16,19L22,13H17Z"/>
+</vector>

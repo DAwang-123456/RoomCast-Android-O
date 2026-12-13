@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RoomTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0F1718</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#FF6FDFCD</item>
+    </style>
+</resources>

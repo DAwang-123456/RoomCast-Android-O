@@ -1,0 +1,23 @@
+RoomCast
+Copyright 2026 RoomCast contributors
+
+RoomCast contributions to this source tree are licensed under the Apache
+License, Version 2.0. See LICENSE. Third-party material retains its own
+attributions and terms.
+
+ScreenCast
+Copyright 2026 Dmitry Dagunts
+https://github.com/ddagunts/ScreenCast/tree/60f2e9ab57361c98c3c14accb86db329b84ee546
+Used under the Apache License, Version 2.0. RoomCast contributors modified
+CastMessage.kt, NsdBrowser.kt, TsMuxer.kt and VideoEncoder.kt in 2026 and
+extracted and modified AVC parsing from VideoEncoder.kt in AvcUnits.kt.
+See docs/SOURCES.md and docs/licenses/ScreenCast-Apache-2.0.txt.
+
+Kotlin Standard Library
+Copyright JetBrains s.r.o. and Kotlin Programming Language contributors.
+JetBrains Java Annotations (13.0)
+Both are distributed under the Apache License, Version 2.0.
+
+Gradle Wrapper 8.13 is included for building this project.
+See docs/licenses/Gradle.txt and docs/licenses/Gradle-NOTICE.txt for the
+Gradle distribution license and notices.

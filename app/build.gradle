@@ -1,0 +1,36 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+android {
+    namespace 'cn.roomcast.mirror'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'cn.roomcast.mirror'
+        minSdk 32
+        targetSdk 36
+        versionCode 6
+        versionName '1.5-beta01'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    buildTypes {
+        debug {
+            applicationIdSuffix '.recovered'
+            versionNameSuffix '-debug'
+        }
+        release {
+            applicationIdSuffix '.community'
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+    lint { abortOnError true }
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20250107'
+}
